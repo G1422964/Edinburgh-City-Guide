@@ -1,0 +1,658 @@
+/* Edinburgh City Guide - basic student CSS */
+
+/* General page style: small margins so the content uses more of the screen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Title and menu */
+header {
+    background-color: #24486a;
+    color: white;
+    padding: 14px 16px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 6px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 2px 8px;
+    padding: 5px;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* Main content */
+main {
+    max-width: 1280px;
+    margin: 18px auto;
+    padding: 0 18px;
+}
+
+section {
+    margin-bottom: 22px;
+}
+
+h2 {
+    color: #24486a;
+}
+
+/* Popular attraction boxes */
+article {
+    background-color: white;
+    border: 1px solid #d6dce3;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+}
+
+article h3 {
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    background-color: #24486a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+/* A small adjustment for mobile phones */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 0 12px;
+    }
+
+    nav a {
+        margin: 4px;
+    }
+}
+
+/* Search and category filter */
+.filters {
+    background-color: #ffffff;
+    border: 1px solid #d6dce3;
+    padding: 15px;
+    margin: 20px 0 10px;
+    border-radius: 5px;
+}
+
+.filters label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.filters input,
+.filters select {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 360px;
+    padding: 8px;
+    border: 1px solid #888;
+    border-radius: 3px;
+    font: inherit;
+}
+
+.filters input:focus,
+.filters select:focus {
+    outline: 2px solid #24486a;
+    outline-offset: 2px;
+}
+
+/* Favourites buttons - simple student styling */
+.favourite-button,
+.remove-button {
+    background-color: #24486a;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 9px 12px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.favourite-button:hover,
+.remove-button:hover {
+    background-color: #183650;
+}
+
+.favourite-button:focus-visible,
+.remove-button:focus-visible {
+    outline: 3px solid #e6a32e;
+    outline-offset: 2px;
+}
+
+.favourite-button[aria-pressed="true"] {
+    background-color: #536a58;
+}
+
+/* Keep HTML's hidden attribute working on all cards. */
+[hidden] {
+    display: none !important;
+}
+
+/* STEP 6: Photographs and show/hide details */
+.attraction-photo,
+.hero-photo {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin: 10px 0 15px;
+    background-color: #e9edf2;
+}
+
+/* Home page: show the ENTIRE castle photo instead of cropping it. */
+.hero-photo {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 560px;
+    object-fit: contain;
+    margin: 12px auto 18px;
+    border-radius: 6px;
+}
+
+.details-button {
+    background-color: white;
+    color: #24486a;
+    border: 1px solid #24486a;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin-left: 8px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.details-button:hover,
+.details-button:focus-visible {
+    background-color: #e9eef5;
+}
+
+.attraction-details {
+    background-color: #f1f4f7;
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 4px;
+}
+
+.attraction-details p {
+    margin: 5px 0;
+}
+
+.photo-credit {
+    font-size: 13px;
+}
+
+/* Stack the two buttons on narrow mobile screens. */
+@media (max-width: 420px) {
+    .details-button {
+        display: block;
+        margin: 8px 0 0;
+    }
+
+    .attraction-photo {
+        height: 180px;
+    }
+
+    .hero-photo {
+        width: auto;
+        height: auto;
+        max-height: none;
+    }
+}
+
+/* Comfortable spacing on tablets and smaller laptops */
+@media (max-width: 900px) {
+    main {
+        padding: 0 16px;
+    }
+
+    .hero-photo {
+        max-width: 100%;
+        max-height: 500px;
+    }
+}
+
+
+/* STEP 6B: simple two-column home page */
+.home-hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #d6dce3;
+    border-radius: 7px;
+    padding: 24px;
+}
+
+.hero-text h2 {
+    font-size: 32px;
+    line-height: 1.25;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    margin: 12px 0;
+}
+
+.explore-link {
+    display: inline-block;
+    background: #24486a;
+    color: #fff;
+    padding: 10px 16px;
+    margin-top: 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.explore-link:hover,
+.explore-link:focus-visible {
+    background: #183650;
+    text-decoration: underline;
+}
+
+.hero-image {
+    min-width: 0;
+    text-align: center;
+}
+
+/* Override the previous full-photo rule without cropping the castle. */
+.home-hero .hero-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: 500px;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+/* Featured places on Home page */
+.featured-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+.featured-grid article {
+    margin: 0;
+}
+
+/* Filters can sit side by side on desktop. */
+.filters {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+.filters label {
+    margin-top: 0;
+}
+.filters input,
+.filters select {
+    max-width: 100%;
+}
+
+/* Two-column grid of six attraction cards */
+.attraction-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+.attraction-grid .attraction-card {
+    min-width: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+.attraction-grid .attraction-photo {
+    width: 100%;
+    max-width: none;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    margin: 6px 0 12px;
+}
+.attraction-grid .attraction-category,
+.attraction-grid .attraction-area {
+    margin: 5px 0;
+}
+.attraction-grid .attraction-description {
+    margin-top: 12px;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+.attraction-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.attraction-actions .details-button {
+    margin: 0;
+}
+
+@media (min-width: 700px) {
+    .filters {
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+    .attraction-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .featured-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 850px) {
+    .home-hero {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        gap: 30px;
+        padding: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-hero {
+        padding: 16px;
+        gap: 16px;
+    }
+    .hero-text h2 {
+        font-size: 26px;
+    }
+    .attraction-grid .attraction-photo {
+        height: 220px;
+    }
+}
+
+/* STEP 7: About and Contact pages */
+.about-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.about-photo {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    border-radius: 6px;
+    margin: 0 auto;
+}
+
+.about-facts {
+    background: white;
+    border: 1px solid #d6dce3;
+    border-radius: 5px;
+    padding: 16px 20px;
+}
+
+.contact-form {
+    max-width: 650px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #d6dce3;
+    border-radius: 6px;
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #7b8792;
+    border-radius: 4px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #24486a;
+    outline-offset: 2px;
+}
+
+.form-field {
+    margin-bottom: 16px;
+}
+
+.form-error {
+    color: #a21d1d;
+    font-size: 14px;
+    margin: 5px 0 0;
+    min-height: 1em;
+}
+
+.form-button {
+    border: 0;
+    border-radius: 4px;
+    background-color: #24486a;
+    color: white;
+    padding: 10px 18px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.form-button:hover,
+.form-button:focus-visible {
+    background-color: #183650;
+}
+
+#form-status {
+    font-weight: bold;
+    margin: 12px 0 0;
+}
+
+@media (min-width: 760px) {
+    .about-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* STEP 8: Favourites page - featured first place and smaller cards.
+   The first saved attraction becomes the large card automatically.
+   This uses basic CSS Grid and does not change our JavaScript. */
+.favourites-hero {
+    color: white;
+    background-color: #24486a;
+    background-image: linear-gradient(rgba(24, 54, 80, 0.85), rgba(24, 54, 80, 0.85)),
+                      url("../media/images/calton-hill.jpg");
+    background-position: center;
+    background-size: cover;
+    border-radius: 7px;
+    padding: 26px 28px;
+    margin-bottom: 18px;
+}
+
+.favourites-hero h2 {
+    color: white;
+    font-size: 30px;
+    margin: 0 0 6px;
+}
+
+.favourites-hero p {
+    margin: 0;
+}
+
+.saved-total {
+    display: inline-block;
+    background-color: #e6eef6;
+    border-left: 4px solid #d1a053;
+    padding: 8px 14px;
+    border-radius: 4px;
+    margin: 0 0 18px;
+}
+
+.empty-favourites {
+    background: white;
+    border: 1px solid #d6dce3;
+    border-radius: 6px;
+    padding: 18px;
+}
+
+/* Three smaller cards per row on a wide screen. */
+.favourites-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+.favourites-grid article {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 13px;
+    border-radius: 7px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.favourites-grid article .attraction-photo {
+    width: 100%;
+    max-width: none;
+    height: 175px;
+    object-fit: cover;
+    margin: 0 0 4px;
+    border-radius: 5px;
+}
+
+.favourites-grid article h3 {
+    font-size: 20px;
+    line-height: 1.3;
+    margin: 0;
+    color: #24486a;
+}
+
+.favourites-grid article p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.favourites-grid article p:first-of-type {
+    font-weight: bold;
+    color: #42576c;
+}
+
+.favourites-grid article p:nth-of-type(2) {
+    color: #596a78;
+}
+
+.favourites-grid article p:nth-of-type(3) {
+    margin: 4px 0 8px;
+    flex-grow: 1;
+}
+
+.favourites-grid article .remove-button {
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+/* First card is wider, with its photo to the left. */
+.favourites-grid article:first-child {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    grid-template-rows: auto auto auto 1fr auto;
+    column-gap: 26px;
+    row-gap: 7px;
+    padding: 16px;
+}
+
+.favourites-grid article:first-child .attraction-photo {
+    grid-column: 1;
+    grid-row: 1 / 6;
+    width: 100%;
+    height: 310px;
+    max-height: 100%;
+    margin: 0;
+}
+
+.favourites-grid article:first-child > :not(img) {
+    grid-column: 2;
+}
+
+.favourites-grid article:first-child h3 {
+    font-size: 27px;
+}
+
+.favourites-grid article:first-child p {
+    font-size: 16px;
+}
+
+/* Two smaller cards per row on tablets. */
+@media (max-width: 900px) {
+    .favourites-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* One card per row on phones; large card also stacks vertically. */
+@media (max-width: 650px) {
+    .favourites-hero {
+        padding: 20px;
+    }
+
+    .favourites-hero h2 {
+        font-size: 25px;
+    }
+
+    .favourites-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .favourites-grid article:first-child {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .favourites-grid article:first-child .attraction-photo {
+        height: 225px;
+        max-height: none;
+    }
+
+    .favourites-grid article:first-child h3 {
+        font-size: 22px;
+    }
+}

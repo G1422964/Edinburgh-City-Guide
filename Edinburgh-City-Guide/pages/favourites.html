@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Your saved attractions in Edinburgh." name="description"/>
+  <title>
+   Edinburgh City Guide - Favourites
+  </title>
+  <link href="../css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header>
+   <h1>
+    Edinburgh City Guide
+   </h1>
+   <nav aria-label="Main navigation">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="attractions.html">
+     Attractions
+    </a>
+    <a aria-current="page" href="favourites.html">
+     Favourites
+    </a>
+    <a href="about.html">
+     About
+    </a>
+    <a href="contact.html">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main class="favourites-page">
+   <section aria-labelledby="favourites-heading" class="favourites-hero">
+    <h2 id="favourites-heading">
+     My Favourite Places
+    </h2>
+    <p>
+     These are the places you have saved while exploring Edinburgh.
+    </p>
+   </section>
+   <p aria-live="polite" class="saved-total" role="status">
+    Saved places:
+    <strong id="saved-count">
+     0
+    </strong>
+   </p>
+   <p class="empty-favourites" id="empty-favourites">
+    You have not saved any places yet. Visit the
+    <a href="attractions.html">
+     Attractions page
+    </a>
+    to add some.
+   </p>
+   <!-- JavaScript will put saved attraction cards here. -->
+   <section aria-label="Saved attractions" class="favourites-grid" id="favourites-list">
+   </section>
+  </main>
+  <footer>
+   <p>
+    Edinburgh City Guide - Student Project
+   </p>
+  </footer>
+  <script src="../js/script.js">
+  </script>
+ </body>
+</html>
+

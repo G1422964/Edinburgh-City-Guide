@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore six popular places to visit in Edinburgh.">
+    <title>Edinburgh City Guide - Attractions</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Edinburgh City Guide</h1>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="attractions.html" aria-current="page">Attractions</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Places to Visit in Edinburgh</h2>
+        <p>Here are six places you can explore during a trip to Edinburgh.</p>
+
+        <!-- Search and category filter -->
+        <div class="filters">
+            <div class="filter-field">
+                <label for="search-attractions">Search attractions:</label>
+                <input type="search" id="search-attractions" placeholder="e.g. Castle">
+            </div>
+            <div class="filter-field">
+                <label for="category-filter">Choose a category:</label>
+                <select id="category-filter">
+                    <option value="all">All categories</option>
+                    <option value="landmark">Landmarks</option>
+                    <option value="museum">Museum</option>
+                    <option value="nature">Nature</option>
+                    <option value="park">Park</option>
+                    <option value="viewpoint">Viewpoint</option>
+                </select>
+            </div>
+        </div>
+        <p id="result-count" role="status" aria-live="polite">Showing 6 attractions.</p>
+        <p>Saved places: <strong id="saved-count">0</strong></p>
+        <p id="no-results" hidden>No attractions match your search.</p>
+
+        <!-- Photo licences and source links are recorded in PHOTO_SOURCES.md. -->
+        <section class="attraction-grid" aria-label="Edinburgh attractions">
+            <article class="attraction-card" data-id="edinburgh-castle" data-category="landmark">
+                <h3>Edinburgh Castle</h3>
+                <img class="attraction-photo" src="../media/images/edinburgh-castle.jpg" alt="Edinburgh Castle in warm evening light" loading="lazy">
+                <p class="attraction-category"><strong>Category:</strong> Historic landmark</p>
+                <p class="attraction-area"><strong>Area:</strong> Castlehill, Old Town</p>
+                <p class="attraction-description">A famous castle on a rocky hill, with views across the city.</p>
+                <div class="attraction-actions">
+                    <button type="button" class="favourite-button" aria-pressed="false">Add to Favourites</button>
+                    <button type="button" class="details-button" aria-expanded="false" aria-controls="details-edinburgh-castle">View Details</button>
+                </div>
+                <div id="details-edinburgh-castle" class="attraction-details" hidden>
+                    <p>The castle stands on Castle Rock above the Old Town. The walk towards the entrance is uphill, so comfortable shoes are useful. Check current ticket prices before visiting.</p>
+                    <p class="photo-credit">Photo: Mohammad Haris (<a href="https://www.pexels.com/photo/edinburgh-castle-edinburgh-scotland-13606201/" target="_blank" rel="noopener noreferrer">Pexels source</a>; Pexels Licence)</p>
+                </div>
+            </article>
+
+            <article class="attraction-card" data-id="royal-mile" data-category="landmark">
+                <h3>Royal Mile</h3>
+                <img class="attraction-photo" src="../media/images/royal-mile.jpg" alt="Historic street scene on the Royal Mile" loading="lazy">
+                <p class="attraction-category"><strong>Category:</strong> Historic street</p>
+                <p class="attraction-area"><strong>Area:</strong> Old Town</p>
+                <p class="attraction-description">A historic street connecting Edinburgh Castle to the Palace of Holyroodhouse.</p>
+                <div class="attraction-actions">
+                    <button type="button" class="favourite-button" aria-pressed="false">Add to Favourites</button>
+                    <button type="button" class="details-button" aria-expanded="false" aria-controls="details-royal-mile">View Details</button>
+                </div>
+                <div id="details-royal-mile" class="attraction-details" hidden>
+                    <p>The Royal Mile runs through Edinburgh Old Town between the castle and Holyroodhouse. Look out for narrow closes, shops and historic buildings along the way.</p>
+                    <p class="photo-credit">Photo: Oleksiy (<a href="https://www.pexels.com/photo/street-scene-on-edinburgh-s-historic-royal-mile-37058090/" target="_blank" rel="noopener noreferrer">Pexels source</a>; Pexels Licence)</p>
+                </div>
+            </article>
+
+            <article class="attraction-card" data-id="national-museum" data-category="museum">
+                <h3>National Museum of Scotland</h3>
+                <img class="attraction-photo" src="../media/images/national-museum.jpg" alt="Light-filled atrium inside the National Museum of Scotland" loading="lazy">
+                <p class="attraction-category"><strong>Category:</strong> Museum</p>
+                <p class="attraction-area"><strong>Area:</strong> Chambers Street, Old Town</p>
+                <p class="attraction-description">A museum with exhibits about Scotland, science and world history.</p>
+                <div class="attraction-actions">
+                    <button type="button" class="favourite-button" aria-pressed="false">Add to Favourites</button>
+                    <button type="button" class="details-button" aria-expanded="false" aria-controls="details-national-museum">View Details</button>
+                </div>
+                <div id="details-national-museum" class="attraction-details" hidden>
+                    <p>The museum is on Chambers Street. Visitors can explore exhibits covering Scotland, science and world cultures. Check the museum website for the latest opening information.</p>
+                    <p class="photo-credit">Photo: Clément Proust (<a href="https://www.pexels.com/photo/interior-of-the-national-museum-of-scotland-atrium-32793404/" target="_blank" rel="noopener noreferrer">Pexels source</a>; Pexels Licence)</p>
+                </div>
+            </article>
+
+            <article class="attraction-card" data-id="arthurs-seat" data-category="nature">
+                <h3>Arthur's Seat</h3>
+                <img class="attraction-photo" src="../media/images/arthurs-seat.jpg" alt="Wide view of Edinburgh from Arthur’s Seat" loading="lazy">
+                <p class="attraction-category"><strong>Category:</strong> Nature</p>
+                <p class="attraction-area"><strong>Area:</strong> Holyrood Park</p>
+                <p class="attraction-description">A hill popular for walking and enjoying views of Edinburgh.</p>
+                <div class="attraction-actions">
+                    <button type="button" class="favourite-button" aria-pressed="false">Add to Favourites</button>
+                    <button type="button" class="details-button" aria-expanded="false" aria-controls="details-arthurs-seat">View Details</button>
+                </div>
+                <div id="details-arthurs-seat" class="attraction-details" hidden>
+                    <p>Arthur&#x27;s Seat is a hill in Holyrood Park. Some paths are steep and can be slippery, so check the weather and wear suitable walking shoes.</p>
+                    <p class="photo-credit">Photo: Zezen Zaenal Mutaqin (<a href="https://www.pexels.com/photo/aerial-view-of-edinburgh-cityscape-from-arthur-s-seat-30635878/" target="_blank" rel="noopener noreferrer">Pexels source</a>; Pexels Licence)</p>
+                </div>
+            </article>
+
+            <article class="attraction-card" data-id="princes-street-gardens" data-category="park">
+                <h3>Princes Street Gardens</h3>
+                <img class="attraction-photo" src="../media/images/princes-street-gardens.jpg" alt="Princes Street Gardens with historic buildings behind" loading="lazy">
+                <p class="attraction-category"><strong>Category:</strong> Park</p>
+                <p class="attraction-area"><strong>Area:</strong> City centre</p>
+                <p class="attraction-description">Public gardens where visitors can relax near the castle.</p>
+                <div class="attraction-actions">
+                    <button type="button" class="favourite-button" aria-pressed="false">Add to Favourites</button>
+                    <button type="button" class="details-button" aria-expanded="false" aria-controls="details-princes-street-gardens">View Details</button>
+                </div>
+                <div id="details-princes-street-gardens" class="attraction-details" hidden>
+                    <p>The gardens are next to Princes Street, close to the castle and the Scott Monument. They are a pleasant place for a short break while exploring the city centre.</p>
+                    <p class="photo-credit">Photo: Hamza Gulzar (<a href="https://www.pexels.com/photo/scenic-view-of-princes-street-gardens-in-edinburgh-37429280/" target="_blank" rel="noopener noreferrer">Pexels source</a>; Pexels Licence)</p>
+                </div>
+            </article>
+
+            <article class="attraction-card" data-id="calton-hill" data-category="viewpoint">
+                <h3>Calton Hill</h3>
+                <img class="attraction-photo" src="../media/images/calton-hill.jpg" alt="Sunset view of the monument on Calton Hill" loading="lazy">
+                <p class="attraction-category"><strong>Category:</strong> Viewpoint</p>
+                <p class="attraction-area"><strong>Area:</strong> East end of Princes Street</p>
+                <p class="attraction-description">A popular viewpoint with monuments and views over the city.</p>
+                <div class="attraction-actions">
+                    <button type="button" class="favourite-button" aria-pressed="false">Add to Favourites</button>
+                    <button type="button" class="details-button" aria-expanded="false" aria-controls="details-calton-hill">View Details</button>
+                </div>
+                <div id="details-calton-hill" class="attraction-details" hidden>
+                    <p>Calton Hill is a short climb from the city centre. You can see several monuments and look across Edinburgh. It can be windy near the top.</p>
+                    <p class="photo-credit">Photo: Andrea Gambirasio (<a href="https://www.pexels.com/photo/sunset-view-of-edinburgh-with-calton-hill-monument-36943996/" target="_blank" rel="noopener noreferrer">Pexels source</a>; Pexels Licence)</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Edinburgh City Guide - Student Project</p>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>
